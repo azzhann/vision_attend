@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089956428623",
+    "project_id": "fyp-diploma-dd5f7",
+    "storage_bucket": "fyp-diploma-dd5f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089956428623:android:7239b8eb654927444b233a",
+        "android_client_info": {
+          "package_name": "com.example.vision_attend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5eg2q1jFmTlyMH6gomW0Sw7Zpc0YuNp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
